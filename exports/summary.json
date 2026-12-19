@@ -1,0 +1,233 @@
+{
+  "seed": 42,
+  "epochs": 65,
+  "blender_collision": {
+    "sentence_a": "the dog bit the mailman",
+    "sentence_b": "the mailman bit the dog",
+    "cosine_similarity": 1.0,
+    "l2_distance": 0.0,
+    "vector_a_preview": [
+      -0.062,
+      -0.1219,
+      0.6034,
+      -0.1628,
+      0.52,
+      0.1028
+    ],
+    "vector_b_preview": [
+      -0.062,
+      -0.1219,
+      0.6034,
+      -0.1628,
+      0.52,
+      0.1028
+    ],
+    "v1_probs_sentence_a": {
+      "dog": 48.59,
+      "mailman": 50.86,
+      "top_prediction": "mailman"
+    },
+    "v1_probs_sentence_b": {
+      "dog": 48.59,
+      "mailman": 50.86,
+      "top_prediction": "mailman"
+    }
+  },
+  "v3_bank_vector_split": {
+    "static_cosine": 1.0,
+    "after_attention_cosine": 0.0307
+  },
+  "scoreboard": {
+    "v1_blender": {
+      "params": 9323,
+      "overall_accuracy_pct": 54.3,
+      "word_order_pct": 50.0,
+      "pronoun_in_dist_pct": 80.0,
+      "pronoun_shifted_pct": 44.5,
+      "polysemy_in_dist_pct": 49.5,
+      "polysemy_shifted_pct": 47.5
+    },
+    "v2_numbered_line": {
+      "params": 53035,
+      "overall_accuracy_pct": 55.0,
+      "word_order_pct": 100.0,
+      "pronoun_in_dist_pct": 62.0,
+      "pronoun_shifted_pct": 13.0,
+      "polysemy_in_dist_pct": 100.0,
+      "polysemy_shifted_pct": 0.0
+    },
+    "v3_spotlight_1head": {
+      "params": 14296,
+      "overall_accuracy_pct": 97.1,
+      "word_order_pct": 100.0,
+      "pronoun_in_dist_pct": 97.0,
+      "pronoun_shifted_pct": 90.0,
+      "polysemy_in_dist_pct": 100.0,
+      "polysemy_shifted_pct": 98.5
+    },
+    "v3_spotlight": {
+      "params": 14341,
+      "overall_accuracy_pct": 97.6,
+      "word_order_pct": 100.0,
+      "pronoun_in_dist_pct": 100.0,
+      "pronoun_shifted_pct": 91.0,
+      "polysemy_in_dist_pct": 100.0,
+      "polysemy_shifted_pct": 97.0
+    }
+  },
+  "real_transformer_summary": {
+    "model_id": "microsoft/Phi-4-mini-instruct",
+    "architecture": {
+      "num_layers": 32,
+      "num_query_heads": 24,
+      "num_kv_heads": 8,
+      "total_attention_heads": 768,
+      "d_model": 3072
+    },
+    "winograd_big": {
+      "p_trophy_pct": 88.11,
+      "p_suitcase_pct": 2.19,
+      "top_next_tokens": [
+        {
+          "token": " trophy",
+          "prob_pct": 88.11
+        },
+        {
+          "token": " \"",
+          "prob_pct": 2.48
+        },
+        {
+          "token": " suitcase",
+          "prob_pct": 2.19
+        },
+        {
+          "token": " word",
+          "prob_pct": 1.74
+        },
+        {
+          "token": ".",
+          "prob_pct": 0.73
+        }
+      ]
+    },
+    "winograd_small": {
+      "p_trophy_pct": 27.34,
+      "p_suitcase_pct": 64.9,
+      "top_next_tokens": [
+        {
+          "token": " suitcase",
+          "prob_pct": 64.9
+        },
+        {
+          "token": " trophy",
+          "prob_pct": 27.34
+        },
+        {
+          "token": " word",
+          "prob_pct": 1.71
+        },
+        {
+          "token": " \"",
+          "prob_pct": 1.31
+        },
+        {
+          "token": " sentence",
+          "prob_pct": 1.06
+        }
+      ]
+    },
+    "top_swinging_head": {
+      "layer": 22,
+      "head": 1,
+      "swing_score": 0.5494,
+      "big_trophy_pct": 55.6,
+      "big_suitcase_pct": 20.7,
+      "small_trophy_pct": 31.7,
+      "small_suitcase_pct": 51.7
+    },
+    "bank_cosine_layer_0": 1.0,
+    "bank_cosine_min": {
+      "layer": 6,
+      "cosine": 0.6529
+    },
+    "top_river_head": {
+      "layer": 4,
+      "head": 11,
+      "river_weight_pct": 91.2,
+      "all_weights": [
+        {
+          "token": "The",
+          "weight_pct": 4.02
+        },
+        {
+          "token": " fisherman",
+          "weight_pct": 0.57
+        },
+        {
+          "token": " sat",
+          "weight_pct": 0.17
+        },
+        {
+          "token": " beside",
+          "weight_pct": 0.07
+        },
+        {
+          "token": " the",
+          "weight_pct": 0.4
+        },
+        {
+          "token": " muddy",
+          "weight_pct": 0.6
+        },
+        {
+          "token": " river",
+          "weight_pct": 91.24
+        },
+        {
+          "token": " bank",
+          "weight_pct": 2.94
+        }
+      ]
+    },
+    "top_money_head": {
+      "layer": 0,
+      "head": 12,
+      "downtown_weight_pct": 91.7,
+      "all_weights": [
+        {
+          "token": "The",
+          "weight_pct": 0.0
+        },
+        {
+          "token": " customer",
+          "weight_pct": 0.0
+        },
+        {
+          "token": " walked",
+          "weight_pct": 0.0
+        },
+        {
+          "token": " into",
+          "weight_pct": 0.0
+        },
+        {
+          "token": " the",
+          "weight_pct": 0.68
+        },
+        {
+          "token": " downtown",
+          "weight_pct": 91.71
+        },
+        {
+          "token": " bank",
+          "weight_pct": 7.61
+        }
+      ]
+    },
+    "top_prev_token_head": {
+      "layer": 31,
+      "head": 1,
+      "prev_token_avg_pct": 78.5
+    }
+  }
+}

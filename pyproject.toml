@@ -1,0 +1,25 @@
+[project]
+name = "simplest-attention"
+version = "0.1.0"
+description = "How ChatGPT knows what 'it' means: Bag-of-Words Blender (v1), Numbered Line (v2), and Q/K/V Self-Attention Spotlight (v3) from scratch in PyTorch + real Transformer attention inspection."
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "marimo>=0.19.0",
+    "matplotlib>=3.9.0",
+    "numpy>=2.0.0",
+    "torch>=2.5.0",
+    "transformers>=4.46.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
